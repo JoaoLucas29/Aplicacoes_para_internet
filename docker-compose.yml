@@ -1,0 +1,18 @@
+# PROJETO DO SaaS (Java + JSP, Tomcat). A API (PHP) é outro projeto: ../ideias-votos-api
+# Não há banco aqui: o SaaS só fala HTTP/JSON com a API.
+# Pré-requisito: a API já deve estar no ar (ela cria a rede "ideias-votos-net").
+services:
+  web:
+    build: .
+    container_name: ideias-votos-web
+    ports:
+      - "8080:8080"                       # SaaS
+    environment:
+      API_BASE_URL: ${API_BASE_URL:-http://api/api}   # nome do serviço da API na rede compartilhada (porta interna 80)
+    restart: on-failure
+    networks: [ideias-net]
+
+networks:
+  ideias-net:
+    name: ideias-votos-net
+    external: true

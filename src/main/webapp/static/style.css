@@ -1,0 +1,63 @@
+:root {
+    --bg: #f5f6fa; --card: #fff; --texto: #1f2430; --suave: #6b7280; --borda: #e3e6ee;
+    --primaria: #4f46e5; --primaria-escura: #4338ca; --perigo: #dc2626; --ok: #15803d;
+}
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--texto); line-height: 1.5; }
+a { color: var(--primaria); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.wrap { max-width: 860px; margin: 0 auto; padding: 0 16px; }
+
+.topo { background: var(--card); border-bottom: 1px solid var(--borda); position: sticky; top: 0; z-index: 5; }
+.topo .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 56px; flex-wrap: wrap; }
+.marca { font-weight: 700; font-size: 1.1rem; color: var(--texto); }
+.topo nav { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+.rodape { color: var(--suave); font-size: .85rem; padding: 24px 16px 40px; }
+
+h1 { margin: 24px 0 8px; font-size: 1.6rem; }
+h2 { margin: 28px 0 12px; font-size: 1.2rem; }
+
+.card { background: var(--card); border: 1px solid var(--borda); border-radius: 12px; padding: 16px; margin: 12px 0; }
+.ideia { display: flex; gap: 16px; }
+.ideia h2 { margin: 0 0 4px; font-size: 1.15rem; }
+.ideia .corpo { min-width: 0; flex: 1; }
+.resumo { margin: 0 0 6px; color: #374151; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.votos { display: flex; flex-direction: column; align-items: center; min-width: 56px; gap: 2px; }
+.votos small { color: var(--suave); }
+.voto-btn { border: 1px solid var(--borda); background: #fafbff; border-radius: 8px; width: 40px; height: 32px; cursor: pointer; font-size: 1rem; color: var(--primaria); }
+.voto-btn:hover { background: var(--primaria); color: #fff; }
+.meta { color: var(--suave); font-size: .9rem; margin: 4px 0; }
+.texto { white-space: pre-wrap; word-wrap: break-word; margin: 12px 0; }
+.detalhe h1 { margin-top: 0; }
+.linha { display: flex; justify-content: space-between; gap: 12px; }
+.vazio { color: var(--suave); padding: 12px 0; }
+
+.cabecalho { display: flex; justify-content: space-between; align-items: end; flex-wrap: wrap; gap: 8px; }
+.filtros { display: flex; gap: 6px; margin-bottom: 8px; }
+.filtros a { padding: 4px 12px; border-radius: 999px; border: 1px solid var(--borda); background: var(--card); color: var(--texto); font-size: .9rem; }
+.filtros a.ativo { background: var(--primaria); border-color: var(--primaria); color: #fff; }
+
+.acoes { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-top: 8px; }
+.contador { margin-right: 8px; color: var(--suave); }
+.inline { display: inline; margin: 0; }
+
+.btn { display: inline-block; border: 0; background: var(--primaria); color: #fff; padding: 8px 14px; border-radius: 8px; cursor: pointer; font-size: .95rem; font-family: inherit; }
+.btn:hover { background: var(--primaria-escura); text-decoration: none; }
+.btn.secundario { background: #eef0f7; color: var(--texto); }
+.btn.secundario:hover { background: #e1e4f0; }
+.btn.perigo { background: var(--perigo); }
+.link { background: none; border: 0; padding: 0; color: var(--primaria); cursor: pointer; font: inherit; }
+.link:hover { text-decoration: underline; }
+.perigo-texto { color: var(--perigo); }
+
+.form label { display: block; font-weight: 600; margin: 12px 0 4px; }
+.form label small { font-weight: 400; color: var(--suave); }
+.form input, .form textarea { width: 100%; padding: 9px 10px; border: 1px solid #cfd4e2; border-radius: 8px; font: inherit; background: #fff; }
+.form input:focus, .form textarea:focus { outline: 2px solid #c7c3fb; border-color: var(--primaria); }
+.form button { margin-top: 14px; }
+.estreito { max-width: 420px; }
+details summary { cursor: pointer; color: var(--primaria); }
+
+.alerta { padding: 10px 14px; border-radius: 8px; margin: 16px 0 0; border: 1px solid; }
+.alerta.ok { background: #ecfdf3; border-color: #a7e3bd; color: var(--ok); }
+.alerta.erro { background: #fef2f2; border-color: #f3b6b6; color: var(--perigo); }
